@@ -16,10 +16,10 @@
    PICTURE: el menú del día ES la pieza: pestañas de día + plato estrella con plato ilustrado.
    COLOUR and TYPE: rojo BAC #E4002B, blanco, gris y negro; Montserrat + Figtree.
    LAYOUT: banda roja con título y días, tarjeta estrella, secciones en rejilla, horario y pie. */
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#111214);--ink:light-dark(#1a1a1a,#f2f2f2);--soft:light-dark(#5f6368,#b4b8bd);
---red:light-dark(#c8122e,#e0203e);--red2:light-dark(#8c0a24,#8c0a24);--xg:#164a30;--gold:#d4aa50;--green:light-dark(#1a1a1a,#f2f2f2);
---saf:#ffffff;--card:light-dark(#ffffff,#1c1d20);--line:light-dark(#e6e7e9,#323438);--tint:light-dark(#f4f5f6,#16171a)}
+:root{color-scheme:light;
+--bg:#ffffff;--ink:#1a1a1a;--soft:#5f6368;
+--red:#c8122e;--red2:#8c0a24;--xg:#164a30;--gold:#d4aa50;--green:#1a1a1a;
+--saf:#ffffff;--card:#ffffff;--line:#e6e7e9;--tint:#f4f5f6}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:16px}.scroll{overflow-x:auto}
@@ -79,9 +79,9 @@ h1{font-size:clamp(34px,6vw,52px);margin:28px 0 6px;color:#fff}
 .sec li .d{grid-column:1/-1;color:var(--soft);font-size:15px}
 .badges{display:inline-flex;gap:6px;margin-left:6px;vertical-align:2px}
 .b{font-size:12px;font-weight:700;border-radius:6px;padding:1px 7px;white-space:nowrap}
-.b.veg{background:light-dark(#e6f2e8,#1d3321);color:light-dark(#2e6b3a,#8fd09a)}
-.b.fit{background:light-dark(#eef0f2,#2a2c30);color:var(--ink)}
-.b.new{background:light-dark(#fde4e4,#3d1516);color:var(--red)}
+.b.veg{background:#e6f2e8;color:#2e6b3a}
+.b.fit{background:#eef0f2;color:var(--ink)}
+.b.new{background:#fde4e4;color:var(--red)}
 .empty{padding:28px;text-align:center;color:var(--soft);border:1.5px dashed var(--line);border-radius:20px;grid-column:1/-1}
 .note{font-size:13px;color:var(--soft);margin:16px 0 0}
 /* info */
@@ -120,7 +120,7 @@ footer .wrap{align-items:center}
 .head h2{font-size:clamp(32px,4.5vw,44px)}.head p{margin:0;color:var(--soft)}
 .combos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
 .combo{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:8px}
-.combo{border:2px solid var(--gold)}.combo h3{font-family:Oswald,sans-serif;text-transform:uppercase;font-size:26px;color:light-dark(var(--xg),var(--gold))}.combo p b{color:var(--red)}#precios .combos{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}#precios .combo p{font-size:17px}.combo p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.combo{border:2px solid var(--gold)}.combo h3{font-family:Oswald,sans-serif;text-transform:uppercase;font-size:26px;color:var(--xg)}.combo p b{color:var(--red)}#precios .combos{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}#precios .combo p{font-size:17px}.combo p{margin:0;color:var(--soft);font-size:15px;flex:1}
 .prices{display:flex;justify-content:space-between;align-items:end;gap:10px;border-top:1px dashed var(--line);padding-top:12px;margin-top:4px}
 .prices span{font-size:13px;color:var(--soft);display:block}
 .prices .reg{font-weight:700;white-space:nowrap;text-decoration:line-through;color:var(--soft)}
@@ -129,7 +129,7 @@ footer .wrap{align-items:center}
 .week th,.week td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:15px}
 .week thead th{background:var(--red);color:#fff;font-weight:700}
 .week td small{display:block;color:var(--soft);font-size:13px}
-.week td.hl{background:light-dark(#fdecef,#2a1418)}
+.week td.hl{background:#fdecef}
 .evgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
 .evgrid h2{font-size:clamp(32px,4.5vw,44px);margin-bottom:10px}.lead{font-size:17px;color:var(--soft);max-width:52ch}
 .evlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0;list-style:none}
@@ -193,13 +193,13 @@ h1{font-family:"Irish Grover",Georgia,serif;letter-spacing:.01em;font-size:clamp
 .navbtn{background:linear-gradient(100deg,#1d5c3c,#0c331f)!important;border:2px solid var(--gold)}
 .sec,.starcard,.week{border:2px solid var(--gold)!important}
 .sec li b{font-family:Oswald,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.01em}
-.sec li .op{color:light-dark(var(--xg),var(--gold))}
+.sec li .op{color:var(--xg)}
 :root[data-theme=dark] .sec li .op{color:var(--gold)}
 .sec h3,.head h2{font-family:Yellowtail,cursive;font-weight:400;color:var(--red);font-size:clamp(34px,4.6vw,50px);letter-spacing:0}
 .week thead{background:linear-gradient(100deg,#1d5c3c,#0c331f)}.week thead th{background:transparent;font-family:Oswald,sans-serif;font-weight:400;letter-spacing:.03em;text-transform:uppercase}
 .week td{font-family:Oswald,sans-serif;font-size:16px}
-.week td.hl{background:light-dark(#fbeef0,#2a1418)}
-.alt{background:light-dark(#f6f3ea,#14160f)}
+.week td.hl{background:#fbeef0}
+.alt{background:#f6f3ea}
 footer{background:linear-gradient(100deg,#1d5c3c,#0c331f);border-top:14px solid transparent;border-image:repeating-linear-gradient(135deg,#c8122e 0 14px,#fff 14px 28px) 14}
 :root,:root[data-theme=dark]{color-scheme:only light!important}html,body{background:#fff!important}
 </style>
